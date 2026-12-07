@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Output and sample files
+*.jpg
+*.jpeg
+*.png
+out/
+output/
+sample-output/
+test-output/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
